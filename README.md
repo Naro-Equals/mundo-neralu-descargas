@@ -1,6 +1,6 @@
 # Mundo Neralu — Descargas oficiales
 
-Descargas oficiales de las apps de **Mundo Neralu** (Abraham García).
+Descargas oficiales de las apps de **Mundo Neralu** (Naro).
 
 Este repositorio **solo distribuye APK compilados** en la pestaña
 [Releases](../../releases), cada uno con su archivo `SHA256SUMS`.
@@ -18,4 +18,4 @@ Si el resultado no dice `OK`, no instales el APK: no es el oficial.
 
 - Canal oficial único: este repositorio y el portafolio Mundo Neralu.
 - Reportes: ver [SECURITY.md](SECURITY.md).
-- Licencia: © 2026 Abraham García / Mundo Neralu. Todos los derechos reservados.
+- Licencia: © 2026 Naro / Mundo Neralu. Todos los derechos reservados.
